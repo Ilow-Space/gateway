@@ -2655,7 +2655,7 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.246.179",
+                        "address": "78.159.246.85",
                         "port": 2053,
                         "users": [
                             {
@@ -2673,8 +2673,8 @@
                 "security": "tls",
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "randomquaint.net",
-                    "fingerprint": "ios",
+                    "serverName": "fitindoor.net",
+                    "fingerprint": "random",
                     "show": false,
                     "alpn": [
                         "h2",
@@ -2696,7 +2696,7 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.246.85",
+                        "address": "78.159.246.179",
                         "port": 2053,
                         "users": [
                             {
@@ -2714,8 +2714,8 @@
                 "security": "tls",
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "fitindoor.net",
-                    "fingerprint": "random",
+                    "serverName": "randomquaint.net",
+                    "fingerprint": "ios",
                     "show": false,
                     "alpn": [
                         "h2",
@@ -3033,6 +3033,43 @@
         },
         {
             "tag": "proxy-76",
+            "protocol": "vless",
+            "settings": {
+                "vnext": [
+                    {
+                        "address": "78.159.246.85",
+                        "port": 2053,
+                        "users": [
+                            {
+                                "encryption": "none",
+                                "id": "95a608b6-bff1-4e10-bb61-0a39f221bb7d",
+                                "level": 8,
+                                "security": "auto"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "streamSettings": {
+                "network": "xhttp",
+                "security": "tls",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "fitindoor.net",
+                    "fingerprint": "ios",
+                    "show": false
+                }
+            },
+            "mux": {
+                "concurrency": -1,
+                "enabled": false,
+                "xudpConcurrency": 8,
+                "xudpProxyUDP443": ""
+            },
+            "_comment": "🇷🇺 VK — #77"
+        },
+        {
+            "tag": "proxy-77",
             "protocol": "vless",
             "settings": {
                 "vnext": [
