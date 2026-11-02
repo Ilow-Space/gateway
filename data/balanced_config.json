@@ -259,7 +259,11 @@
                     "allowInsecure": false,
                     "serverName": "fitindoor.net",
                     "fingerprint": "ios",
-                    "show": false
+                    "show": false,
+                    "alpn": [
+                        "http/1.1",
+                        "h2"
+                    ]
                 }
             },
             "mux": {
@@ -295,8 +299,12 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "fitindoor.net",
-                    "fingerprint": "firefox",
-                    "show": false
+                    "fingerprint": "safari",
+                    "show": false,
+                    "alpn": [
+                        "http/1.1",
+                        "h2"
+                    ]
                 }
             },
             "mux": {
@@ -332,12 +340,8 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "fitindoor.net",
-                    "fingerprint": "safari",
-                    "show": false,
-                    "alpn": [
-                        "http/1.1",
-                        "h2"
-                    ]
+                    "fingerprint": "firefox",
+                    "show": false
                 }
             },
             "mux": {
@@ -374,11 +378,7 @@
                     "allowInsecure": false,
                     "serverName": "fitindoor.net",
                     "fingerprint": "ios",
-                    "show": false,
-                    "alpn": [
-                        "http/1.1",
-                        "h2"
-                    ]
+                    "show": false
                 }
             },
             "mux": {
@@ -414,7 +414,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "flatcrest.net",
-                    "fingerprint": "safari",
+                    "fingerprint": "firefox",
                     "show": false
                 }
             },
@@ -499,6 +499,43 @@
                 "xudpProxyUDP443": ""
             },
             "_comment": "🇷🇺 VK — #9"
+        },
+        {
+            "tag": "proxy-9",
+            "protocol": "vless",
+            "settings": {
+                "vnext": [
+                    {
+                        "address": "188.72.103.4",
+                        "port": 443,
+                        "users": [
+                            {
+                                "encryption": "none",
+                                "id": "9737cc16-7266-45ce-94d9-6e05a45e0b9c",
+                                "level": 8,
+                                "security": "auto"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "streamSettings": {
+                "network": "xhttp",
+                "security": "tls",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "ru.nnight.cfd",
+                    "fingerprint": "firefox",
+                    "show": false
+                }
+            },
+            "mux": {
+                "concurrency": -1,
+                "enabled": false,
+                "xudpConcurrency": 8,
+                "xudpProxyUDP443": ""
+            },
+            "_comment": "🇷🇺 Selectel — #10"
         },
         {
             "tag": "direct",
