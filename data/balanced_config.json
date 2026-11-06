@@ -230,6 +230,47 @@
             "_comment": "🇷🇺 VK — #2"
         },
         {
+            "tag": "proxy-2",
+            "protocol": "vless",
+            "settings": {
+                "vnext": [
+                    {
+                        "address": "185.86.145.173",
+                        "port": 443,
+                        "users": [
+                            {
+                                "encryption": "none",
+                                "id": "13718497-ab31-4144-b2dc-3d9315366376",
+                                "level": 8,
+                                "security": "auto"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "streamSettings": {
+                "network": "xhttp",
+                "security": "tls",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "megawasp.net",
+                    "fingerprint": "firefox",
+                    "show": false,
+                    "alpn": [
+                        "h2",
+                        "http/1.1"
+                    ]
+                }
+            },
+            "mux": {
+                "concurrency": -1,
+                "enabled": false,
+                "xudpConcurrency": 8,
+                "xudpProxyUDP443": ""
+            },
+            "_comment": "🇷🇺 VK — #3"
+        },
+        {
             "tag": "direct",
             "protocol": "freedom"
         },
