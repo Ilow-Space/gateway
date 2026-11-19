@@ -194,8 +194,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.245.147",
-                        "port": 445,
+                        "address": "185.86.145.173",
+                        "port": 443,
                         "users": [
                             {
                                 "encryption": "none",
@@ -208,19 +208,13 @@
                 ]
             },
             "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
-                },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
+                "network": "xhttp",
+                "security": "tls",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "wholebeam.com",
                     "fingerprint": "firefox",
-                    "show": false,
-                    "spiderX": ""
+                    "show": false
                 }
             },
             "mux": {
