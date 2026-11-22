@@ -194,8 +194,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "185.86.145.173",
-                        "port": 443,
+                        "address": "78.159.245.147",
+                        "port": 445,
                         "users": [
                             {
                                 "encryption": "none",
@@ -208,13 +208,19 @@
                 ]
             },
             "streamSettings": {
-                "network": "xhttp",
-                "security": "tls",
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "wholebeam.com",
+                "network": "grpc",
+                "security": "reality",
+                "grpcSettings": {
+                    "serviceName": "grpc",
+                    "multiMode": false
+                },
+                "realitySettings": {
+                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+                    "shortId": "",
+                    "serverName": "passport.yandex.ru",
                     "fingerprint": "firefox",
-                    "show": false
+                    "show": false,
+                    "spiderX": ""
                 }
             },
             "mux": {
@@ -251,11 +257,7 @@
                     "allowInsecure": false,
                     "serverName": "wholebeam.com",
                     "fingerprint": "firefox",
-                    "show": false,
-                    "alpn": [
-                        "h2",
-                        "http/1.1"
-                    ]
+                    "show": false
                 }
             },
             "mux": {
@@ -291,7 +293,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "wholebeam.com",
-                    "fingerprint": "edge",
+                    "fingerprint": "firefox",
                     "show": false
                 }
             },
@@ -365,7 +367,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "wholebeam.com",
-                    "fingerprint": "edge",
+                    "fingerprint": "ios",
                     "show": false
                 }
             },
@@ -402,8 +404,12 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "wholebeam.com",
-                    "fingerprint": "firefox",
-                    "show": false
+                    "fingerprint": "edge",
+                    "show": false,
+                    "alpn": [
+                        "h2",
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -439,7 +445,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "wholebeam.com",
-                    "fingerprint": "qq",
+                    "fingerprint": "firefox",
                     "show": false
                 }
             },
@@ -513,8 +519,12 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "wholebeam.com",
-                    "fingerprint": "ios",
-                    "show": false
+                    "fingerprint": "random",
+                    "show": false,
+                    "alpn": [
+                        "h2",
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -524,43 +534,6 @@
                 "xudpProxyUDP443": ""
             },
             "_comment": "🇷🇺 VK — #10"
-        },
-        {
-            "tag": "proxy-10",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "185.86.145.173",
-                        "port": 443,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "xhttp",
-                "security": "tls",
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "wholebeam.com",
-                    "fingerprint": "ios",
-                    "show": false
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #11"
         },
         {
             "tag": "direct",
