@@ -157,8 +157,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.62",
-                        "port": 2053,
+                        "address": "185.22.234.129",
+                        "port": 443,
                         "users": [
                             {
                                 "encryption": "none",
@@ -171,13 +171,22 @@
                 ]
             },
             "streamSettings": {
-                "network": "xhttp",
+                "network": "ws",
                 "security": "tls",
+                "wsSettings": {
+                    "path": "/useraction/collect/8a64b355ef0c/",
+                    "headers": {
+                        "Host": ""
+                    }
+                },
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "polarladder.com",
+                    "serverName": "smartcdn.top",
                     "fingerprint": "chrome",
-                    "show": false
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -219,7 +228,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smartcdn.top",
-                    "fingerprint": "firefox",
+                    "fingerprint": "safari",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -240,8 +249,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "185.22.234.129",
-                        "port": 443,
+                        "address": "46.243.232.222",
+                        "port": 2053,
                         "users": [
                             {
                                 "encryption": "none",
@@ -254,20 +263,15 @@
                 ]
             },
             "streamSettings": {
-                "network": "ws",
+                "network": "xhttp",
                 "security": "tls",
-                "wsSettings": {
-                    "path": "/useraction/collect/8a64b355ef0c/",
-                    "headers": {
-                        "Host": ""
-                    }
-                },
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "smartcdn.top",
-                    "fingerprint": "safari",
+                    "serverName": "curlypebble.com",
+                    "fingerprint": "chrome",
                     "show": false,
                     "alpn": [
+                        "h2",
                         "http/1.1"
                     ]
                 }
@@ -286,7 +290,7 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.62",
+                        "address": "46.243.232.222",
                         "port": 2053,
                         "users": [
                             {
@@ -304,9 +308,13 @@
                 "security": "tls",
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "polarladder.com",
+                    "serverName": "curlypebble.com",
                     "fingerprint": "firefox",
-                    "show": false
+                    "show": false,
+                    "alpn": [
+                        "h2",
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -323,8 +331,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.11",
-                        "port": 445,
+                        "address": "46.243.232.222",
+                        "port": 2053,
                         "users": [
                             {
                                 "encryption": "none",
@@ -337,19 +345,13 @@
                 ]
             },
             "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
-                },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
-                    "fingerprint": "random",
-                    "show": false,
-                    "spiderX": ""
+                "network": "xhttp",
+                "security": "tls",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "curlypebble.com",
+                    "fingerprint": "firefox",
+                    "show": false
                 }
             },
             "mux": {
@@ -385,12 +387,8 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "curlypebble.com",
-                    "fingerprint": "chrome",
-                    "show": false,
-                    "alpn": [
-                        "h2",
-                        "http/1.1"
-                    ]
+                    "fingerprint": "safari",
+                    "show": false
                 }
             },
             "mux": {
@@ -400,203 +398,6 @@
                 "xudpProxyUDP443": ""
             },
             "_comment": "🇷🇺 VK — #6"
-        },
-        {
-            "tag": "proxy-6",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "46.243.232.222",
-                        "port": 2053,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "xhttp",
-                "security": "tls",
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "curlypebble.com",
-                    "fingerprint": "edge",
-                    "show": false,
-                    "alpn": [
-                        "h2",
-                        "http/1.1"
-                    ]
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #7"
-        },
-        {
-            "tag": "proxy-7",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "46.243.232.222",
-                        "port": 2053,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "xhttp",
-                "security": "tls",
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "curlypebble.com",
-                    "fingerprint": "firefox",
-                    "show": false,
-                    "alpn": [
-                        "h2",
-                        "http/1.1"
-                    ]
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #8"
-        },
-        {
-            "tag": "proxy-8",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "46.243.232.222",
-                        "port": 2053,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "xhttp",
-                "security": "tls",
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "curlypebble.com",
-                    "fingerprint": "safari",
-                    "show": false,
-                    "alpn": [
-                        "h2",
-                        "http/1.1"
-                    ]
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #9"
-        },
-        {
-            "tag": "proxy-9",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "78.159.240.62",
-                        "port": 2053,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "xhttp",
-                "security": "tls",
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "polarladder.com",
-                    "fingerprint": "chrome",
-                    "show": false
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #10"
-        },
-        {
-            "tag": "proxy-10",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "46.243.232.222",
-                        "port": 2053,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "xhttp",
-                "security": "tls",
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "curlypebble.com",
-                    "fingerprint": "firefox",
-                    "show": false
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #11"
         },
         {
             "tag": "direct",
