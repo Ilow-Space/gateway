@@ -194,49 +194,6 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.11",
-                        "port": 445,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
-                },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
-                    "fingerprint": "firefox",
-                    "show": false,
-                    "spiderX": ""
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #2"
-        },
-        {
-            "tag": "proxy-2",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
                         "address": "78.159.240.62",
                         "port": 2053,
                         "users": [
@@ -258,6 +215,52 @@
                     "serverName": "polarladder.com",
                     "fingerprint": "chrome",
                     "show": false
+                }
+            },
+            "mux": {
+                "concurrency": -1,
+                "enabled": false,
+                "xudpConcurrency": 8,
+                "xudpProxyUDP443": ""
+            },
+            "_comment": "🇷🇺 VK — #2"
+        },
+        {
+            "tag": "proxy-2",
+            "protocol": "vless",
+            "settings": {
+                "vnext": [
+                    {
+                        "address": "185.22.234.129",
+                        "port": 443,
+                        "users": [
+                            {
+                                "encryption": "none",
+                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
+                                "level": 8,
+                                "security": "auto"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "streamSettings": {
+                "network": "ws",
+                "security": "tls",
+                "wsSettings": {
+                    "path": "/useraction/collect/8a64b355ef0c/",
+                    "headers": {
+                        "Host": ""
+                    }
+                },
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "smartcdn.top",
+                    "fingerprint": "chrome",
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -350,49 +353,6 @@
                 "xudpProxyUDP443": ""
             },
             "_comment": "🇷🇺 VK — #5"
-        },
-        {
-            "tag": "proxy-5",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "78.159.240.11",
-                        "port": 445,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
-                },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
-                    "fingerprint": "ios",
-                    "show": false,
-                    "spiderX": ""
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #6"
         },
         {
             "tag": "direct",
