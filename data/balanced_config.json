@@ -157,8 +157,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "185.22.234.129",
-                        "port": 443,
+                        "address": "78.159.240.11",
+                        "port": 445,
                         "users": [
                             {
                                 "encryption": "none",
@@ -171,22 +171,19 @@
                 ]
             },
             "streamSettings": {
-                "network": "ws",
-                "security": "tls",
-                "wsSettings": {
-                    "path": "/useraction/collect/8a64b355ef0c/",
-                    "headers": {
-                        "Host": ""
-                    }
+                "network": "grpc",
+                "security": "reality",
+                "grpcSettings": {
+                    "serviceName": "grpc",
+                    "multiMode": false
                 },
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "smartcdn.top",
-                    "fingerprint": "chrome",
+                "realitySettings": {
+                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+                    "shortId": "",
+                    "serverName": "passport.yandex.ru",
+                    "fingerprint": "firefox",
                     "show": false,
-                    "alpn": [
-                        "http/1.1"
-                    ]
+                    "spiderX": ""
                 }
             },
             "mux": {
@@ -228,7 +225,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smartcdn.top",
-                    "fingerprint": "firefox",
+                    "fingerprint": "chrome",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -274,7 +271,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smartcdn.top",
-                    "fingerprint": "safari",
+                    "fingerprint": "firefox",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -295,8 +292,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.11",
-                        "port": 445,
+                        "address": "185.22.234.129",
+                        "port": 443,
                         "users": [
                             {
                                 "encryption": "none",
@@ -309,19 +306,22 @@
                 ]
             },
             "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
+                "network": "ws",
+                "security": "tls",
+                "wsSettings": {
+                    "path": "/useraction/collect/8a64b355ef0c/",
+                    "headers": {
+                        "Host": ""
+                    }
                 },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
-                    "fingerprint": "ios",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "smartcdn.top",
+                    "fingerprint": "safari",
                     "show": false,
-                    "spiderX": ""
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
