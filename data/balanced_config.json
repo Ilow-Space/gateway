@@ -157,33 +157,31 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.11",
-                        "port": 445,
+                        "address": "46.182.24.167",
+                        "port": 443,
                         "users": [
                             {
                                 "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
+                                "id": "a7810e85-0ce5-41b8-9868-c9435618b85e",
                                 "level": 8,
-                                "security": "auto"
+                                "security": "auto",
+                                "flow": "xtls-rprx-vision"
                             }
                         ]
                     }
                 ]
             },
             "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
-                },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
-                    "fingerprint": "random",
+                "network": "raw",
+                "security": "tls",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "selec-bs1.gamma-kvn.com",
+                    "fingerprint": "chrome",
                     "show": false,
-                    "spiderX": ""
+                    "alpn": [
+                        "h2"
+                    ]
                 }
             },
             "mux": {
@@ -192,7 +190,7 @@
                 "xudpConcurrency": 8,
                 "xudpProxyUDP443": ""
             },
-            "_comment": "🇷🇺 VK — #1"
+            "_comment": "🇷🇺 Selectel — #1"
         },
         {
             "tag": "proxy-1",
@@ -220,7 +218,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "selec-bs1.gamma-kvn.com",
-                    "fingerprint": "chrome",
+                    "fingerprint": "edge",
                     "show": false,
                     "alpn": [
                         "h2"
@@ -261,7 +259,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "selec-bs1.gamma-kvn.com",
-                    "fingerprint": "firefox",
+                    "fingerprint": "ios",
                     "show": false,
                     "alpn": [
                         "h2"
@@ -302,11 +300,8 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "selec-bs1.gamma-kvn.com",
-                    "fingerprint": "ios",
-                    "show": false,
-                    "alpn": [
-                        "h2"
-                    ]
+                    "fingerprint": "firefox",
+                    "show": false
                 }
             },
             "mux": {
