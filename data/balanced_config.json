@@ -181,7 +181,7 @@
                     "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
                     "shortId": "",
                     "serverName": "passport.yandex.ru",
-                    "fingerprint": "random",
+                    "fingerprint": "ios",
                     "show": false,
                     "spiderX": ""
                 }
@@ -224,9 +224,9 @@
                     "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
                     "shortId": "",
                     "serverName": "passport.yandex.ru",
-                    "fingerprint": "safari",
+                    "fingerprint": "firefox",
                     "show": false,
-                    "spiderX": "/v/7zpcygyz3dulk"
+                    "spiderX": "/v/7zpgq7humsv6y"
                 }
             },
             "mux": {
@@ -267,9 +267,9 @@
                     "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
                     "shortId": "",
                     "serverName": "passport.yandex.ru",
-                    "fingerprint": "edge",
+                    "fingerprint": "firefox",
                     "show": false,
-                    "spiderX": "/v/7zpcygyz3dulk"
+                    "spiderX": ""
                 }
             },
             "mux": {
@@ -310,9 +310,9 @@
                     "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
                     "shortId": "",
                     "serverName": "passport.yandex.ru",
-                    "fingerprint": "firefox",
+                    "fingerprint": "ios",
                     "show": false,
-                    "spiderX": ""
+                    "spiderX": "/v/7zpcygyz3dulk"
                 }
             },
             "mux": {
@@ -353,9 +353,9 @@
                     "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
                     "shortId": "",
                     "serverName": "passport.yandex.ru",
-                    "fingerprint": "firefox",
+                    "fingerprint": "chrome",
                     "show": false,
-                    "spiderX": "/"
+                    "spiderX": ""
                 }
             },
             "mux": {
@@ -396,9 +396,9 @@
                     "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
                     "shortId": "",
                     "serverName": "passport.yandex.ru",
-                    "fingerprint": "edge",
+                    "fingerprint": "firefox",
                     "show": false,
-                    "spiderX": ""
+                    "spiderX": "/"
                 }
             },
             "mux": {
@@ -415,7 +415,7 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.11",
+                        "address": "46.243.234.101",
                         "port": 445,
                         "users": [
                             {
@@ -441,7 +441,7 @@
                     "serverName": "passport.yandex.ru",
                     "fingerprint": "firefox",
                     "show": false,
-                    "spiderX": "/"
+                    "spiderX": ""
                 }
             },
             "mux": {
@@ -458,7 +458,7 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.11",
+                        "address": "78.159.246.83",
                         "port": 445,
                         "users": [
                             {
@@ -482,9 +482,9 @@
                     "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
                     "shortId": "",
                     "serverName": "passport.yandex.ru",
-                    "fingerprint": "random",
+                    "fingerprint": "safari",
                     "show": false,
-                    "spiderX": "/v/7zpcygyz3dulk"
+                    "spiderX": "/v/7zpgq7humsv6y"
                 }
             },
             "mux": {
@@ -501,7 +501,7 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.246.83",
+                        "address": "78.159.240.11",
                         "port": 445,
                         "users": [
                             {
@@ -544,12 +544,12 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "78.159.240.11",
-                        "port": 445,
+                        "address": "46.243.235.28",
+                        "port": 443,
                         "users": [
                             {
                                 "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
+                                "id": "0c90f7c9-c292-4bb0-9b4c-4cab0bf4a240",
                                 "level": 8,
                                 "security": "auto"
                             }
@@ -558,19 +558,22 @@
                 ]
             },
             "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
+                "network": "ws",
+                "security": "tls",
+                "wsSettings": {
+                    "path": "/api/v1/stream",
+                    "headers": {
+                        "Host": "leankale.com"
+                    }
                 },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
-                    "fingerprint": "chrome",
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "leankale.com",
+                    "fingerprint": "android",
                     "show": false,
-                    "spiderX": "/"
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -580,49 +583,6 @@
                 "xudpProxyUDP443": ""
             },
             "_comment": "🇷🇺 VK — #10"
-        },
-        {
-            "tag": "proxy-10",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "78.159.246.83",
-                        "port": 445,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "37af0181-5598-4aad-a040-d926bcb65757",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "grpc",
-                "security": "reality",
-                "grpcSettings": {
-                    "serviceName": "grpc",
-                    "multiMode": false
-                },
-                "realitySettings": {
-                    "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-                    "shortId": "",
-                    "serverName": "passport.yandex.ru",
-                    "fingerprint": "random",
-                    "show": false,
-                    "spiderX": ""
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #11"
         },
         {
             "tag": "direct",
