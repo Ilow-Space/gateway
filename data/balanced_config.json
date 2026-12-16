@@ -263,7 +263,11 @@
                     "allowInsecure": false,
                     "serverName": "warmgull.com",
                     "fingerprint": "firefox",
-                    "show": false
+                    "show": false,
+                    "alpn": [
+                        "http/1.1",
+                        "h2"
+                    ]
                 }
             },
             "mux": {
@@ -300,11 +304,7 @@
                     "allowInsecure": false,
                     "serverName": "warmgull.com",
                     "fingerprint": "firefox",
-                    "show": false,
-                    "alpn": [
-                        "http/1.1",
-                        "h2"
-                    ]
+                    "show": false
                 }
             },
             "mux": {
