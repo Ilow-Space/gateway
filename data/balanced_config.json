@@ -176,17 +176,14 @@
                 "wsSettings": {
                     "path": "/api/v2/events",
                     "headers": {
-                        "Host": "smallyak.com"
+                        "Host": ""
                     }
                 },
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "qq",
-                    "show": false,
-                    "alpn": [
-                        "http/1.1"
-                    ]
+                    "fingerprint": "chrome",
+                    "show": false
                 }
             },
             "mux": {
@@ -228,7 +225,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "firefox",
+                    "fingerprint": "chrome",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -274,7 +271,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "ios",
+                    "fingerprint": "firefox",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -320,7 +317,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "chrome",
+                    "fingerprint": "ios",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -366,7 +363,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "edge",
+                    "fingerprint": "qq",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -387,8 +384,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "46.243.232.100",
-                        "port": 2083,
+                        "address": "185.86.145.118",
+                        "port": 2053,
                         "users": [
                             {
                                 "encryption": "none",
@@ -401,16 +398,21 @@
                 ]
             },
             "streamSettings": {
-                "network": "xhttp",
+                "network": "ws",
                 "security": "tls",
+                "wsSettings": {
+                    "path": "/api/v2/events",
+                    "headers": {
+                        "Host": "smallyak.com"
+                    }
+                },
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "warmgull.com",
-                    "fingerprint": "firefox",
+                    "serverName": "smallyak.com",
+                    "fingerprint": "edge",
                     "show": false,
                     "alpn": [
-                        "http/1.1",
-                        "h2"
+                        "http/1.1"
                     ]
                 }
             },
@@ -453,7 +455,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "android",
+                    "fingerprint": "chrome",
                     "show": false,
                     "alpn": [
                         "http/1.1"
