@@ -183,7 +183,10 @@
                     "allowInsecure": false,
                     "serverName": "burstwe.net",
                     "fingerprint": "chrome",
-                    "show": false
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -200,8 +203,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "46.243.232.100",
-                        "port": 2083,
+                        "address": "185.86.145.118",
+                        "port": 2053,
                         "users": [
                             {
                                 "encryption": "none",
@@ -214,13 +217,22 @@
                 ]
             },
             "streamSettings": {
-                "network": "xhttp",
+                "network": "ws",
                 "security": "tls",
+                "wsSettings": {
+                    "path": "/api/v2/events",
+                    "headers": {
+                        "Host": "smallyak.com"
+                    }
+                },
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "warmgull.com",
-                    "fingerprint": "qq",
-                    "show": false
+                    "serverName": "smallyak.com",
+                    "fingerprint": "chrome",
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -237,8 +249,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "46.243.232.100",
-                        "port": 2083,
+                        "address": "185.86.145.118",
+                        "port": 2053,
                         "users": [
                             {
                                 "encryption": "none",
@@ -251,12 +263,18 @@
                 ]
             },
             "streamSettings": {
-                "network": "xhttp",
+                "network": "ws",
                 "security": "tls",
+                "wsSettings": {
+                    "path": "/api/v2/events",
+                    "headers": {
+                        "Host": ""
+                    }
+                },
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "warmgull.com",
-                    "fingerprint": "firefox",
+                    "serverName": "smallyak.com",
+                    "fingerprint": "android",
                     "show": false
                 }
             },
@@ -299,7 +317,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "ios",
+                    "fingerprint": "firefox",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -345,7 +363,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "qq",
+                    "fingerprint": "ios",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -385,14 +403,17 @@
                 "wsSettings": {
                     "path": "/api/v2/events",
                     "headers": {
-                        "Host": ""
+                        "Host": "smallyak.com"
                     }
                 },
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
                     "fingerprint": "chrome",
-                    "show": false
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -405,6 +426,95 @@
         },
         {
             "tag": "proxy-6",
+            "protocol": "vless",
+            "settings": {
+                "vnext": [
+                    {
+                        "address": "185.86.145.118",
+                        "port": 2053,
+                        "users": [
+                            {
+                                "encryption": "none",
+                                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                                "level": 8,
+                                "security": "auto"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "streamSettings": {
+                "network": "ws",
+                "security": "tls",
+                "wsSettings": {
+                    "path": "/api/v2/events",
+                    "headers": {
+                        "Host": "smallyak.com"
+                    }
+                },
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "smallyak.com",
+                    "fingerprint": "qq",
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
+                }
+            },
+            "mux": {
+                "concurrency": -1,
+                "enabled": false,
+                "xudpConcurrency": 8,
+                "xudpProxyUDP443": ""
+            },
+            "_comment": "🇷🇺 VK — #7"
+        },
+        {
+            "tag": "proxy-7",
+            "protocol": "vless",
+            "settings": {
+                "vnext": [
+                    {
+                        "address": "185.86.145.118",
+                        "port": 2053,
+                        "users": [
+                            {
+                                "encryption": "none",
+                                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                                "level": 8,
+                                "security": "auto"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "streamSettings": {
+                "network": "ws",
+                "security": "tls",
+                "wsSettings": {
+                    "path": "/api/v2/events",
+                    "headers": {
+                        "Host": ""
+                    }
+                },
+                "tlsSettings": {
+                    "allowInsecure": false,
+                    "serverName": "smallyak.com",
+                    "fingerprint": "safari",
+                    "show": false
+                }
+            },
+            "mux": {
+                "concurrency": -1,
+                "enabled": false,
+                "xudpConcurrency": 8,
+                "xudpProxyUDP443": ""
+            },
+            "_comment": "🇷🇺 VK — #8"
+        },
+        {
+            "tag": "proxy-8",
             "protocol": "vless",
             "settings": {
                 "vnext": [
@@ -447,98 +557,6 @@
                 "xudpConcurrency": 8,
                 "xudpProxyUDP443": ""
             },
-            "_comment": "🇷🇺 VK — #7"
-        },
-        {
-            "tag": "proxy-7",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "185.86.145.118",
-                        "port": 2053,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "ws",
-                "security": "tls",
-                "wsSettings": {
-                    "path": "/api/v2/events",
-                    "headers": {
-                        "Host": "smallyak.com"
-                    }
-                },
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "smallyak.com",
-                    "fingerprint": "safari",
-                    "show": false,
-                    "alpn": [
-                        "http/1.1"
-                    ]
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
-            "_comment": "🇷🇺 VK — #8"
-        },
-        {
-            "tag": "proxy-8",
-            "protocol": "vless",
-            "settings": {
-                "vnext": [
-                    {
-                        "address": "185.86.145.118",
-                        "port": 2053,
-                        "users": [
-                            {
-                                "encryption": "none",
-                                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                                "level": 8,
-                                "security": "auto"
-                            }
-                        ]
-                    }
-                ]
-            },
-            "streamSettings": {
-                "network": "ws",
-                "security": "tls",
-                "wsSettings": {
-                    "path": "/api/v2/events",
-                    "headers": {
-                        "Host": "smallyak.com"
-                    }
-                },
-                "tlsSettings": {
-                    "allowInsecure": false,
-                    "serverName": "smallyak.com",
-                    "fingerprint": "firefox",
-                    "show": false,
-                    "alpn": [
-                        "http/1.1"
-                    ]
-                }
-            },
-            "mux": {
-                "concurrency": -1,
-                "enabled": false,
-                "xudpConcurrency": 8,
-                "xudpProxyUDP443": ""
-            },
             "_comment": "🇷🇺 VK — #9"
         },
         {
@@ -547,8 +565,8 @@
             "settings": {
                 "vnext": [
                     {
-                        "address": "185.86.145.118",
-                        "port": 2053,
+                        "address": "46.243.232.100",
+                        "port": 2083,
                         "users": [
                             {
                                 "encryption": "none",
@@ -561,22 +579,13 @@
                 ]
             },
             "streamSettings": {
-                "network": "ws",
+                "network": "xhttp",
                 "security": "tls",
-                "wsSettings": {
-                    "path": "/api/v2/events",
-                    "headers": {
-                        "Host": "smallyak.com"
-                    }
-                },
                 "tlsSettings": {
                     "allowInsecure": false,
-                    "serverName": "smallyak.com",
-                    "fingerprint": "chrome",
-                    "show": false,
-                    "alpn": [
-                        "http/1.1"
-                    ]
+                    "serverName": "warmgull.com",
+                    "fingerprint": "firefox",
+                    "show": false
                 }
             },
             "mux": {
