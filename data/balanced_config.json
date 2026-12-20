@@ -176,14 +176,17 @@
                 "wsSettings": {
                     "path": "/api/v2/events",
                     "headers": {
-                        "Host": ""
+                        "Host": "smallyak.com"
                     }
                 },
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "android",
-                    "show": false
+                    "fingerprint": "chrome",
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -219,14 +222,17 @@
                 "wsSettings": {
                     "path": "/api/v2/events",
                     "headers": {
-                        "Host": ""
+                        "Host": "smallyak.com"
                     }
                 },
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "firefox",
-                    "show": false
+                    "fingerprint": "edge",
+                    "show": false,
+                    "alpn": [
+                        "http/1.1"
+                    ]
                 }
             },
             "mux": {
@@ -360,7 +366,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "chrome",
+                    "fingerprint": "qq",
                     "show": false,
                     "alpn": [
                         "http/1.1"
@@ -406,7 +412,7 @@
                 "tlsSettings": {
                     "allowInsecure": false,
                     "serverName": "smallyak.com",
-                    "fingerprint": "ios",
+                    "fingerprint": "android",
                     "show": false,
                     "alpn": [
                         "http/1.1"
